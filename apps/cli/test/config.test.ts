@@ -163,9 +163,9 @@ describe("greenfield configuration", () => {
     });
     const priorInstallation = {
       ...configuration,
-      model: { ...configuration.model, id: "openai-codex/gpt-5.6-sol" },
+      model: { ...configuration.model, id: "openai/gpt-6.1-sol" },
     };
-    assert.equal(validateConfiguration(priorInstallation).model.id, "openai/gpt-6.1-sol");
+    assert.equal(validateConfiguration(priorInstallation).model.id, "openai/gpt-6.2-sol");
   });
 
   it("migrates the previous Codex provider to the OpenAI login", () => {
@@ -179,7 +179,7 @@ describe("greenfield configuration", () => {
         ...configuration,
         model: { ...configuration.model, id: "openai-codex/gpt-6-sol" },
       }).model.id,
-      "openai/gpt-6.1-sol",
+      "openai/gpt-6.2-sol",
     );
   });
 

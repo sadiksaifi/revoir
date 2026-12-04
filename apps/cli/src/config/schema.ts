@@ -1,7 +1,7 @@
 import { isAbsolute } from "node:path";
 
 export const CONFIG_VERSION = 1 as const;
-export const DEFAULT_MODEL = "openai/gpt-6.1-sol";
+export const DEFAULT_MODEL = "openai/gpt-6.2-sol";
 export const DEFAULT_REASONING = "high" as const;
 export const DEFAULT_REVIEW_TIMEOUT_MS = 20 * 60 * 1000;
 export const DEFAULT_SHELL_COMMAND_TIMEOUT_MS = 2 * 60 * 1000;
