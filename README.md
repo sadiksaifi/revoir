@@ -5,7 +5,7 @@ account and organizations you belong to. A macOS service receives eligible pull-
 jobs through Cloudflare, runs an embedded Pi agent with OpenAI, and publishes a
 GitHub check plus review findings—or a clean result.
 
-Reviews use `openai/gpt-6.1-sol` with high reasoning. Revoir shares Pi's OpenAI
+Reviews use `openai/gpt-6.2-sol` with high reasoning. Revoir shares Pi's OpenAI
 login, including an existing "Sign in with ChatGPT" session.
 
 It is intentionally not a hosted multi-user product. One installation trusts one

@@ -15,7 +15,12 @@ import {
   writePolicy,
   type RevoirPolicy,
 } from "./config/policy.js";
-import { createConfiguration, DEFAULT_MODEL, type RevoirConfiguration } from "./config/schema.js";
+import {
+  createConfiguration,
+  DEFAULT_MODEL,
+  DEFAULT_REASONING,
+  type RevoirConfiguration,
+} from "./config/schema.js";
 import type { SetupCheckpoint } from "./config/setup-checkpoint.js";
 import { loadConfiguration, writeConfiguration } from "./config/store.js";
 import {
@@ -445,7 +450,7 @@ async function probeSetupAndInitializers(input: PackageSmokeInput): Promise<void
       },
     },
     defaults: {
-      model: { id: "openai/gpt-6.1-sol", reasoning: "high" },
+      model: { id: DEFAULT_MODEL, reasoning: DEFAULT_REASONING },
       service: { executablePath: "/usr/local/bin:/usr/bin:/bin" },
       timeouts: { reviewMs: 1_200_000, shellCommandMs: 120_000 },
       paths: { cacheDir: paths.cacheDir, stateDir: paths.stateDir, dataDir: paths.dataDir },
